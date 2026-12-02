@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/bin/Debug/net10.0/lab3-Multiple_inheritance
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/bin/Debug/net10.0/lab3-Multiple_inheritance.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/bin/Debug/net10.0/lab3-Multiple_inheritance.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/bin/Debug/net10.0/lab3-Multiple_inheritance.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/bin/Debug/net10.0/lab3-Multiple_inheritance.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/obj/Debug/net10.0/lab3-Multiple_inheritance.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/obj/Debug/net10.0/lab3-Multiple_inheritance.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/obj/Debug/net10.0/lab3-Multiple_inheritance.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/obj/Debug/net10.0/lab3-Multiple_inheritance.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/obj/Debug/net10.0/lab3-Multiple_inheritance.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/obj/Debug/net10.0/refint/lab3-Multiple_inheritance.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/obj/Debug/net10.0/lab3-Multiple_inheritance.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/obj/Debug/net10.0/lab3-Multiple_inheritance.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab3-Multiple_inheritance/obj/Debug/net10.0/ref/lab3-Multiple_inheritance.dll

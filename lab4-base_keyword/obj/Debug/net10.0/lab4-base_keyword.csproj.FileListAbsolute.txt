@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/bin/Debug/net10.0/lab4-base_keyword
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/bin/Debug/net10.0/lab4-base_keyword.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/bin/Debug/net10.0/lab4-base_keyword.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/bin/Debug/net10.0/lab4-base_keyword.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/bin/Debug/net10.0/lab4-base_keyword.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/obj/Debug/net10.0/lab4-base_keyword.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/obj/Debug/net10.0/lab4-base_keyword.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/obj/Debug/net10.0/lab4-base_keyword.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/obj/Debug/net10.0/lab4-base_keyword.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/obj/Debug/net10.0/lab4-base_keyword.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/obj/Debug/net10.0/refint/lab4-base_keyword.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/obj/Debug/net10.0/lab4-base_keyword.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/obj/Debug/net10.0/lab4-base_keyword.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab4-base_keyword/obj/Debug/net10.0/ref/lab4-base_keyword.dll

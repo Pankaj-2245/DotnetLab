@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/obj/Debug/net10.0/lab10-Exception_handling.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/obj/Debug/net10.0/lab10-Exception_handling.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/obj/Debug/net10.0/lab10-Exception_handling.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/obj/Debug/net10.0/lab10-Exception_handling.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/bin/Debug/net10.0/lab10-Exception_handling
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/bin/Debug/net10.0/lab10-Exception_handling.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/bin/Debug/net10.0/lab10-Exception_handling.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/bin/Debug/net10.0/lab10-Exception_handling.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/bin/Debug/net10.0/lab10-Exception_handling.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/obj/Debug/net10.0/lab10-Exception_handling.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/obj/Debug/net10.0/refint/lab10-Exception_handling.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/obj/Debug/net10.0/lab10-Exception_handling.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/obj/Debug/net10.0/lab10-Exception_handling.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab10-Exception_handling/obj/Debug/net10.0/ref/lab10-Exception_handling.dll

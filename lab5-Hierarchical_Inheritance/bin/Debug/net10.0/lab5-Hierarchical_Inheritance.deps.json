@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "lab5-Hierarchical_Inheritance/1.0.0": {
+        "runtime": {
+          "lab5-Hierarchical_Inheritance.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "lab5-Hierarchical_Inheritance/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

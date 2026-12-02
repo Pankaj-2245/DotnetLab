@@ -1,0 +1,2 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=62EB1C92_002D03C9_002D1511_002D201A_002DAE1A8AD52EAE_002Fd_003AViews_002Fd_003AAccount_002Ff_003ASignUp_002Ecshtml/@EntryIndexedValue">ExplicitlyExcluded</s:String></wpf:ResourceDictionary>

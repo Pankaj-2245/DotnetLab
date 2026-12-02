@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/bin/Debug/net10.0/partialclass
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/bin/Debug/net10.0/partialclass.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/bin/Debug/net10.0/partialclass.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/bin/Debug/net10.0/partialclass.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/bin/Debug/net10.0/partialclass.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/obj/Debug/net10.0/partialclass.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/obj/Debug/net10.0/partialclass.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/obj/Debug/net10.0/partialclass.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/obj/Debug/net10.0/partialclass.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/obj/Debug/net10.0/partialclass.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/obj/Debug/net10.0/refint/partialclass.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/obj/Debug/net10.0/partialclass.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/obj/Debug/net10.0/partialclass.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/partialclass/obj/Debug/net10.0/ref/partialclass.dll

@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/bin/Debug/net10.0/lab8-Generic_delegate
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/bin/Debug/net10.0/lab8-Generic_delegate.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/bin/Debug/net10.0/lab8-Generic_delegate.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/bin/Debug/net10.0/lab8-Generic_delegate.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/bin/Debug/net10.0/lab8-Generic_delegate.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/obj/Debug/net10.0/lab8-Generic_delegate.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/obj/Debug/net10.0/lab8-Generic_delegate.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/obj/Debug/net10.0/lab8-Generic_delegate.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/obj/Debug/net10.0/lab8-Generic_delegate.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/obj/Debug/net10.0/lab8-Generic_delegate.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/obj/Debug/net10.0/refint/lab8-Generic_delegate.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/obj/Debug/net10.0/lab8-Generic_delegate.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/obj/Debug/net10.0/lab8-Generic_delegate.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab8-Generic_delegate/obj/Debug/net10.0/ref/lab8-Generic_delegate.dll

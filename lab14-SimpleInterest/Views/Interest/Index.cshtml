@@ -1,0 +1,35 @@
+@model SimpleInterest.Models.Interest
+
+@{
+    ViewData["Title"] = "Simple Interest Calculator";
+}
+
+<h2>Simple Interest Calculator</h2>
+<p>lab14 Pankaj Shah </p>
+
+<form asp-controller="Interest" asp-action="Index" method="post">
+
+    <div>
+        <label>Principal:</label>
+        <input asp-for="Principal" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Rate (%):</label>
+        <input asp-for="Rate" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Time (Years):</label>
+        <input asp-for="Time" />
+    </div>
+
+    <br />
+
+    <button type="submit">Calculate</button>
+
+</form>

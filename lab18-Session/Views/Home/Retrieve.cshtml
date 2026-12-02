@@ -1,0 +1,18 @@
+@{
+    ViewData["Title"] = "Retrieve Session";
+}
+
+<h2>Retrieve Session Data</h2>
+
+@if (ViewBag.Name != null)
+{
+    <p>Stored Name: <strong>@ViewBag.Name</strong></p>
+}
+else
+{
+    <p>No session data found.</p>
+}
+
+<br />
+
+<a asp-action="Index">Go Back</a>

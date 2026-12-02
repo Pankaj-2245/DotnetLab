@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/bin/Debug/net10.0/lab20-Enumeration1
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/bin/Debug/net10.0/lab20-Enumeration1.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/bin/Debug/net10.0/lab20-Enumeration1.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/bin/Debug/net10.0/lab20-Enumeration1.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/bin/Debug/net10.0/lab20-Enumeration1.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/obj/Debug/net10.0/lab20-Enumeration1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/obj/Debug/net10.0/lab20-Enumeration1.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/obj/Debug/net10.0/lab20-Enumeration1.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/obj/Debug/net10.0/lab20-Enumeration1.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/obj/Debug/net10.0/lab20-Enumeration1.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/obj/Debug/net10.0/refint/lab20-Enumeration1.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/obj/Debug/net10.0/lab20-Enumeration1.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/obj/Debug/net10.0/lab20-Enumeration1.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab20-Enumeration1/obj/Debug/net10.0/ref/lab20-Enumeration1.dll

@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/bin/Debug/net10.0/lab2-balance_array
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/bin/Debug/net10.0/lab2-balance_array.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/bin/Debug/net10.0/lab2-balance_array.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/bin/Debug/net10.0/lab2-balance_array.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/bin/Debug/net10.0/lab2-balance_array.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/obj/Debug/net10.0/lab2-balance_array.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/obj/Debug/net10.0/lab2-balance_array.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/obj/Debug/net10.0/lab2-balance_array.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/obj/Debug/net10.0/lab2-balance_array.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/obj/Debug/net10.0/lab2-balance_array.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/obj/Debug/net10.0/refint/lab2-balance_array.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/obj/Debug/net10.0/lab2-balance_array.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/obj/Debug/net10.0/lab2-balance_array.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab2-balance_array/obj/Debug/net10.0/ref/lab2-balance_array.dll

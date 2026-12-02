@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/bin/Debug/net10.0/lab24-Struct
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/bin/Debug/net10.0/lab24-Struct.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/bin/Debug/net10.0/lab24-Struct.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/bin/Debug/net10.0/lab24-Struct.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/bin/Debug/net10.0/lab24-Struct.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/obj/Debug/net10.0/lab24-Struct.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/obj/Debug/net10.0/lab24-Struct.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/obj/Debug/net10.0/lab24-Struct.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/obj/Debug/net10.0/lab24-Struct.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/obj/Debug/net10.0/lab24-Struct.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/obj/Debug/net10.0/refint/lab24-Struct.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/obj/Debug/net10.0/lab24-Struct.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/obj/Debug/net10.0/lab24-Struct.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab24-Struct/obj/Debug/net10.0/ref/lab24-Struct.dll

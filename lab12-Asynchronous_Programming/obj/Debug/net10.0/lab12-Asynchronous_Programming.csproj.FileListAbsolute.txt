@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/bin/Debug/net10.0/lab12-Asynchronous_Programming
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/bin/Debug/net10.0/lab12-Asynchronous_Programming.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/bin/Debug/net10.0/lab12-Asynchronous_Programming.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/bin/Debug/net10.0/lab12-Asynchronous_Programming.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/bin/Debug/net10.0/lab12-Asynchronous_Programming.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/obj/Debug/net10.0/lab12-Asynchronous_Programming.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/obj/Debug/net10.0/lab12-Asynchronous_Programming.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/obj/Debug/net10.0/lab12-Asynchronous_Programming.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/obj/Debug/net10.0/lab12-Asynchronous_Programming.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/obj/Debug/net10.0/lab12-Asynchronous_Programming.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/obj/Debug/net10.0/refint/lab12-Asynchronous_Programming.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/obj/Debug/net10.0/lab12-Asynchronous_Programming.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/obj/Debug/net10.0/lab12-Asynchronous_Programming.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab12-Asynchronous_Programming/obj/Debug/net10.0/ref/lab12-Asynchronous_Programming.dll

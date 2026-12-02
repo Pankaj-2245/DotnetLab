@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/bin/Debug/net10.0/lab5-Hierarchical_Inheritance
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/bin/Debug/net10.0/lab5-Hierarchical_Inheritance.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/bin/Debug/net10.0/lab5-Hierarchical_Inheritance.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/bin/Debug/net10.0/lab5-Hierarchical_Inheritance.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/bin/Debug/net10.0/lab5-Hierarchical_Inheritance.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/obj/Debug/net10.0/lab5-Hierarchical_Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/obj/Debug/net10.0/lab5-Hierarchical_Inheritance.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/obj/Debug/net10.0/lab5-Hierarchical_Inheritance.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/obj/Debug/net10.0/lab5-Hierarchical_Inheritance.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/obj/Debug/net10.0/lab5-Hierarchical_Inheritance.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/obj/Debug/net10.0/refint/lab5-Hierarchical_Inheritance.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/obj/Debug/net10.0/lab5-Hierarchical_Inheritance.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/obj/Debug/net10.0/lab5-Hierarchical_Inheritance.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab5-Hierarchical_Inheritance/obj/Debug/net10.0/ref/lab5-Hierarchical_Inheritance.dll

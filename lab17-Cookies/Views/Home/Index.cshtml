@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cookie Demo</title>
+</head>
+
+<body>
+
+    <h1>ASP.NET Core MVC Cookie lab</h1>
+    <p>Pankaj Shah lab17</p>
+
+    <h3>Store Cookie</h3>
+
+    <form method="post" action="/Home/Store">
+        <label>Enter Username:</label>
+        <input type="text" name="userName" required />
+
+        <button type="submit">Store Cookie</button>
+    </form>
+
+    <br />
+
+    <h3>Retrieve Cookie</h3>
+
+    <form method="get" action="/Home/Retrieve">
+        <button type="submit">Retrieve Cookie</button>
+    </form>
+
+    <br />
+
+    <h3>Delete Cookie</h3>
+
+    <form method="get" action="/Home/Delete">
+        <button type="submit">Delete Cookie</button>
+    </form>
+
+    <br />
+
+    @if (ViewBag.Message != null)
+    {
+        <p>@ViewBag.Message</p>
+    }
+
+    @if (ViewBag.UserName != null)
+    {
+        <p>Stored Username: @ViewBag.UserName</p>
+    }
+
+</body>
+
+</html>

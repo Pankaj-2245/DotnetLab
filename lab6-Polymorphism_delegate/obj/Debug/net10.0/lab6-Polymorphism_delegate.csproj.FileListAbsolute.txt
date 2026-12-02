@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/bin/Debug/net10.0/lab6-Polymorphism_delegate
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/bin/Debug/net10.0/lab6-Polymorphism_delegate.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/bin/Debug/net10.0/lab6-Polymorphism_delegate.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/bin/Debug/net10.0/lab6-Polymorphism_delegate.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/bin/Debug/net10.0/lab6-Polymorphism_delegate.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/obj/Debug/net10.0/lab6-Polymorphism_delegate.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/obj/Debug/net10.0/lab6-Polymorphism_delegate.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/obj/Debug/net10.0/lab6-Polymorphism_delegate.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/obj/Debug/net10.0/lab6-Polymorphism_delegate.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/obj/Debug/net10.0/lab6-Polymorphism_delegate.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/obj/Debug/net10.0/refint/lab6-Polymorphism_delegate.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/obj/Debug/net10.0/lab6-Polymorphism_delegate.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/obj/Debug/net10.0/lab6-Polymorphism_delegate.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab6-Polymorphism_delegate/obj/Debug/net10.0/ref/lab6-Polymorphism_delegate.dll

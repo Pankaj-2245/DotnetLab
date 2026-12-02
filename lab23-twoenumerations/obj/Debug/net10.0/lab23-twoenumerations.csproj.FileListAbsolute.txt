@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/bin/Debug/net10.0/lab23-twoenumerations
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/bin/Debug/net10.0/lab23-twoenumerations.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/bin/Debug/net10.0/lab23-twoenumerations.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/bin/Debug/net10.0/lab23-twoenumerations.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/bin/Debug/net10.0/lab23-twoenumerations.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/obj/Debug/net10.0/lab23-twoenumerations.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/obj/Debug/net10.0/lab23-twoenumerations.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/obj/Debug/net10.0/lab23-twoenumerations.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/obj/Debug/net10.0/lab23-twoenumerations.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/obj/Debug/net10.0/lab23-twoenumerations.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/obj/Debug/net10.0/refint/lab23-twoenumerations.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/obj/Debug/net10.0/lab23-twoenumerations.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/obj/Debug/net10.0/lab23-twoenumerations.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab23-twoenumerations/obj/Debug/net10.0/ref/lab23-twoenumerations.dll

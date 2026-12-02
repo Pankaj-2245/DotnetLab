@@ -1,0 +1,101 @@
+@model lab15_SignUp_Form.Models.User
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Sign Up</title>
+
+    <style>
+            body {
+                background-color: #f2f2f2;
+            }
+
+            .container {
+                width: 400px;
+                margin: 50px auto;
+                background: white;
+                padding: 25px;
+                border-radius: 8px;
+            }
+
+            input,
+            select {
+                width: 100%;
+                padding: 8px;
+                margin: 8px 0 15px;
+                box-sizing: border-box;
+            }
+
+            input[type="radio"] {
+                width: auto;
+            }
+
+            button {
+                width: 100%;
+                padding: 10px;
+                background-color: #007bff;
+                color: white;
+                border: none;
+                cursor: pointer;
+            }
+
+            .error {
+                color: red;
+            }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Sign Up Form</h2>
+
+        <form asp-controller="Account" asp-action="Signup" method="post">
+
+            <label>Full Name</label>
+            <input asp-for="FullName" />
+            <span asp-validation-for="FullName" class="error"></span>
+
+            <label>Email</label>
+            <input asp-for="Email" type="email" />
+            <span asp-validation-for="Email" class="error"></span>
+
+            <label>Username</label>
+            <input asp-for="Username" />
+            <span asp-validation-for="Username" class="error"></span>
+
+            <label>Password</label>
+            <input asp-for="Password" type="password" />
+            <span asp-validation-for="Password" class="error"></span>
+
+            <label>Gender</label><br>
+
+            <input asp-for="Gender" type="radio" value="Male" /> Male
+            <input asp-for="Gender" type="radio" value="Female" /> Female
+            <input asp-for="Gender" type="radio" value="Other" /> Other
+
+            <br><br>
+
+            <label>Country</label>
+            <select asp-for="Country">
+                <option value="">-- Select Country --</option>
+                <option value="Nepal">Nepal</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+                <option value="Canada">Canada</option>
+            </select>
+
+            <span asp-validation-for="Country" class="error"></span>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "lab1-jagged_array/1.0.0": {
+        "runtime": {
+          "lab1-jagged_array.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "lab1-jagged_array/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

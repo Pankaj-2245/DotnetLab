@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/bin/Debug/net10.0/lab1-jagged_array
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/bin/Debug/net10.0/lab1-jagged_array.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/bin/Debug/net10.0/lab1-jagged_array.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/bin/Debug/net10.0/lab1-jagged_array.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/bin/Debug/net10.0/lab1-jagged_array.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/obj/Debug/net10.0/lab1-jagged_array.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/obj/Debug/net10.0/lab1-jagged_array.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/obj/Debug/net10.0/lab1-jagged_array.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/obj/Debug/net10.0/lab1-jagged_array.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/obj/Debug/net10.0/lab1-jagged_array.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/obj/Debug/net10.0/refint/lab1-jagged_array.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/obj/Debug/net10.0/lab1-jagged_array.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/obj/Debug/net10.0/lab1-jagged_array.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab1-jagged_array/obj/Debug/net10.0/ref/lab1-jagged_array.dll

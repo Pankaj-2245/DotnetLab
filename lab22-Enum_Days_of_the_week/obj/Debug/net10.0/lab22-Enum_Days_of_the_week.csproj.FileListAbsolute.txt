@@ -1,0 +1,14 @@
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/bin/Debug/net10.0/lab22-Enum_Days_of_the_week
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/bin/Debug/net10.0/lab22-Enum_Days_of_the_week.deps.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/bin/Debug/net10.0/lab22-Enum_Days_of_the_week.runtimeconfig.json
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/bin/Debug/net10.0/lab22-Enum_Days_of_the_week.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/bin/Debug/net10.0/lab22-Enum_Days_of_the_week.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/obj/Debug/net10.0/lab22-Enum_Days_of_the_week.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/obj/Debug/net10.0/lab22-Enum_Days_of_the_week.AssemblyInfoInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/obj/Debug/net10.0/lab22-Enum_Days_of_the_week.AssemblyInfo.cs
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/obj/Debug/net10.0/lab22-Enum_Days_of_the_week.csproj.CoreCompileInputs.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/obj/Debug/net10.0/lab22-Enum_Days_of_the_week.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/obj/Debug/net10.0/refint/lab22-Enum_Days_of_the_week.dll
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/obj/Debug/net10.0/lab22-Enum_Days_of_the_week.pdb
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/obj/Debug/net10.0/lab22-Enum_Days_of_the_week.genruntimeconfig.cache
+/Users/rishikeshshah/Documents/CSIT/CSIT_6th_sem/NCC/lab/lab22-Enum_Days_of_the_week/obj/Debug/net10.0/ref/lab22-Enum_Days_of_the_week.dll
