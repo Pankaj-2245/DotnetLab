@@ -47,3 +47,48 @@ Create a simple ASP.NET Core MVC application that calculates simple interest. Th
 
 ## Lab 15
 Create an ASP.NET Core MVC application to implement a sign-up form. When the user clicks the submit button, display all the entered information on a separate result page.
+
+## Lab 16
+Write a program to demonstrate in-memory caching in asp.net core mvc.
+
+## Lab 17
+Write a program to demonstrate retrieve, Store and Cookies asp.net core mvc.
+
+## Lab 18
+Write a program to demonstrate retrieve, Store and Session asp.net core mvc.
+
+## Lab 19
+Write a program to validate form using a jquery use number validation, Compare password validation, only eight character allowed, required validator.
+
+## Lab 20
+Write a C# program which stores values in two enumerations, Department and college. It uses two function to display the data contained in department and college enumeration.
+
+## Lab 21 
+Create a C# program that stores values in an enumeration VehicleType and displays the fuel type for each vehicle (e.g., Car = Petrol, Bike = Petrol, Bus = Diesel).
+
+## Lab 22 
+Create a program that uses an enumeration DaysOfWeek and a function to display whether a given day is a weekend or a weekday.
+
+## Lab 23 
+Create a C# program that stores values in two enumerations, Courses and Professors. Write two functions to display the data contained in each enumeration.
+
+## Lab 24 
+Write a C# program which stores values in two struct, Department and college. It uses two function to display the data contained in department and college structure.
+
+## Lab 25 
+Write a C# program to insert 5 employee and then display employee record in descending order with respect to employee salary. You have given table name tblEmployee with fields (id int, name nvarchar(50), age int, gender nvarchar(50), salary (decimal)) using ADO.NET.
+
+## Lab 26
+Create a C# Console Application that connects to a SQL Server database and retrieves all records from the Student table using SqlDataReader and SqlDataAdapter.
+
+## Lab 27
+Write a C# Console Application to authenticate a user from a SQL Server database. The application should accept a username and password from the user through the console, connect to the SQL Server database using ADO.NET, validate the entered credentials against the records stored in the tbUser table, and display an appropriate message indicating whether the login is successful or unsuccessful based on the authentication result.
+
+## Lab 28
+Create a table named Employee (ID, Name, Salary, Gender). Perform the following operations using Entity Framework.
+1. Insert 5 employee record in table.
+2. Retrieve Name whose salary is greater than 5000 and gender Female.
+3. Delete the Employee whose Id-1,
+4. Retrieve last 3 records from Employee Table.
+
+
